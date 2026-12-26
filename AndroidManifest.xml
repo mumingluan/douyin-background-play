@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.axuan.douyinbackgroundplay" android:versionCode="1" android:versionName="0.1.0">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+ <application android:label="抖音后台播放" android:allowBackup="false" android:hasCode="true">
+  <meta-data android:name="xposedmodule" android:value="true"/>
+  <meta-data android:name="xposedauthor" android:value="Axuan"/>
+  <meta-data android:name="xposeddescription" android:value="解除作品 listen_video_status 对抖音原生后台播放的限制。"/>
+  <meta-data android:name="xposedminversion" android:value="82"/>
+  <meta-data android:name="xposedscope" android:resource="@array/xposed_scope"/>
+ </application>
+</manifest>
